@@ -1,0 +1,31 @@
+
+Use as logger or SKSE::log {e.g. logger::info()} to alias parametricised spdlog alias: 
+            // C++ code in logger.h
+            namespace logger = SKSE::log;
+
+Use your own namespace (by aliasing SKSE::log) to easily swap to alias with different parameter set:
+    // C++ code in logger.h
+            namespace Mylogger = SKSE::log;
+            Mylogger::trace("Logged using a nice shorthand for SKSE::log");
+
+==================================
+
+
+    spdlog::info("Hi from info!");
+    spdlog::error("SKSE log error {} occurred", xy);
+
+>> in the log:
+    [2022-12-11 12:52:35.797] [plugin-log] [info] Hi from info!
+    [2022-12-11 12:52:35.798] [plugin-log] [error] SKSE log error xy occurred
+
+    ------------------------------
+
+SKSE::log calls spdlog but adds a prefix which shows the line of code which the log was sent from.
+    SKSE::log::info("Hi from info!");
+    SKSE::log::error("SKSE log error {} occurred", xy);
+
+>> in the log:
+    [2022-12-11 12:52:35.798] [plugin-log] [info] [plugin.cpp:52] Hi from info!
+    [2022-12-11 12:52:35.798] [plugin-log] [error] [plugin.cpp:53] SKSE log error xy occurred
+    [2022-12-11 12:52:35.798] [plugin-log] [trace] [plugin.cpp:58] Logged using a nice shorthand for SKSE::log
+

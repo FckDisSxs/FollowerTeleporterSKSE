@@ -1,0 +1,16 @@
+
+in mod.cpp file, add:
+
+#include "logger.h"  // copy logger.h into your project
+
+
+SKSEPluginLoad(const SKSE::LoadInterface *skse) {
+    SKSE::Init(skse);
+
+    // Setup logging (e.g. using spdlog)
+    SetupLog();
+
+    // ...mod code...
+    return true;
+}
+

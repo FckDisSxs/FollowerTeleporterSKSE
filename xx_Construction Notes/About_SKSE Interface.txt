@@ -1,0 +1,12 @@
+
+
+// SKSEPluginLoad: Expanding expression
+// extern "C" [[maybe_unused]] __declspec(dllexport) bool SKSEPlugin_Load(const SKSE::LoadInterface* skse)
+    // 
+    // Type: Macro           - Defines a function signature for export from a C++ DLL in a way that retains compatibility with other languages
+    // extern "C"            - compiles without Cpp name mangling as literal string for the skse plugin load interface, which is non-C++
+    // [[maybe_unused]]      - tells the compiler the function may be unused, suppressing warnings about unsed functions
+    // __declspec(dllexport) - marks the function for export from the DLL, making it accessible to external modules.
+    // bool SKSEPlugin_Load  - bool return type
+    // (__VA_ARGS__)         - variadic argument list (flexibility in Var type and count)
+

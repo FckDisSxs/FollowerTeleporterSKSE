@@ -1,0 +1,11 @@
+
+Log levels: 
+    trace
+    debug
+    info
+    warn
+    error
+    critical
+
+// henceforth, forward only error and critical lvl messages to printed log
+spdlog::set_level(log_level:spedlog::level::err)

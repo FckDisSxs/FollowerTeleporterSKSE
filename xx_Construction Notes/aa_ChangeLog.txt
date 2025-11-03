@@ -1,0 +1,20 @@
+
+- Moved to subfolder:
+	xx_Construction Notes\Clutter Files\
+		CODE_OF_CONDUCT
+		LICENSE
+
+CMakeLists.txt 
+- now calls DLL 'FollowerTeleporterSKSE'.DLL
+- now outputs DLL & .pdb to {Project}\xx_Construction Notes\FollowerTeleporterSKSE
+	(appends folders: \skse\PLUGINS\...DLL spawns here...)
+	(Imported a mod to Vortex to catch mod files, but still have to pull over manually)
+
+CMakePresets.json
+- now has a custom key '__notes' for dev notes. Refer to custom scheme in .vs\CMakePresets_custom:scheme.json to make CMake accept the key
+
+.clangd
+- newly created
+
+plugin.cpp
+- added #include "pch.h"
