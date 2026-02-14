@@ -5,7 +5,7 @@
 build
 cmake-build*
 
-# ========= SKSE plugin output ========
+# ========= SKSE plugin output ===============
 # Ignore any folder named Data anywhere in the repository
 Data/
 
@@ -15,3 +15,7 @@ xx_Construction Notes/FollowerTeleporterSKSE/Data/
 # ignore final builds - these are not part of the Source
 *.dll
 *.pdb
+
+# ========= Personal Notes, Work Files =======
+.lnk
+xx_Construction Notes/
