@@ -1,5 +1,17 @@
+# ========= Build Files for Visual Studio ====
 .idea
 .vs
 .vscode/settings.json
 build
 cmake-build*
+
+# ========= SKSE plugin output ========
+# Ignore any folder named Data anywhere in the repository
+Data/
+
+# ignore only the specific skse staging path
+xx_Construction Notes/FollowerTeleporterSKSE/Data/
+
+# ignore final builds - these are not part of the Source
+*.dll
+*.pdb
